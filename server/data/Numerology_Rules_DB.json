@@ -1,0 +1,658 @@
+[
+  {
+    "life_path": 1,
+    "best_totals": [
+      1,
+      3,
+      5
+    ],
+    "neutral_totals": [
+      6,
+      9
+    ],
+    "avoid_totals": [
+      2,
+      4,
+      7,
+      8
+    ],
+    "preferred_prefixes": [
+      "85",
+      "86",
+      "95",
+      "65",
+      "75",
+      "33",
+      "39"
+    ],
+    "neutral_prefixes": [
+      "15",
+      "51",
+      "19",
+      "91"
+    ],
+    "weak_prefixes": [
+      "82",
+      "84",
+      "42",
+      "47"
+    ],
+    "middle_prefer": "1,3,5,6,9",
+    "middle_avoid": "2,4,7,8",
+    "best_suffixes": [
+      "33",
+      "41",
+      "14",
+      "65",
+      "75",
+      "86"
+    ],
+    "good_suffixes": [
+      "50",
+      "59",
+      "68",
+      "66",
+      "19"
+    ],
+    "avoid_suffixes": [
+      "29",
+      "92",
+      "49",
+      "94",
+      "77",
+      "22",
+      "44",
+      "88"
+    ],
+    "suggestion": "For Life Path 1: Prefer totals [1, 3, 5]; neutral [6, 9]; avoid [2, 4, 7, 8]. Prefixes: prefer ['85', '86', '95', '65', '75', '33', '39'], neutral ['15', '51', '19', '91'], weak ['82', '84', '42', '47']. Middle: prefer 1,3,5,6,9; avoid 2,4,7,8. Suffix: best ['33', '41', '14', '65', '75', '86']; good ['50', '59', '68', '66', '19']; avoid ['29', '92', '49', '94', '77', '22', '44', '88']. Ensure total reduces to one of the preferred totals; aim for endings 33/41/65/75/86.",
+    "verdict_thresholds": {
+      "excellent": 85,
+      "good": 70,
+      "average": 55,
+      "weak": 0
+    }
+  },
+  {
+    "life_path": 2,
+    "best_totals": [
+      2,
+      3,
+      6
+    ],
+    "neutral_totals": [
+      1,
+      5
+    ],
+    "avoid_totals": [
+      4,
+      7,
+      8,
+      9
+    ],
+    "preferred_prefixes": [
+      "85",
+      "86",
+      "95",
+      "65",
+      "75",
+      "33",
+      "39"
+    ],
+    "neutral_prefixes": [
+      "15",
+      "51",
+      "19",
+      "91"
+    ],
+    "weak_prefixes": [
+      "82",
+      "84",
+      "42",
+      "47"
+    ],
+    "middle_prefer": "2,3,6,1,5",
+    "middle_avoid": "4,7,8,9",
+    "best_suffixes": [
+      "33",
+      "41",
+      "14",
+      "65",
+      "75",
+      "86"
+    ],
+    "good_suffixes": [
+      "50",
+      "59",
+      "68",
+      "66",
+      "19"
+    ],
+    "avoid_suffixes": [
+      "29",
+      "92",
+      "49",
+      "94",
+      "77",
+      "22",
+      "44",
+      "88"
+    ],
+    "suggestion": "For Life Path 2: Prefer totals [2, 3, 6]; neutral [1, 5]; avoid [4, 7, 8, 9]. Prefixes: prefer ['85', '86', '95', '65', '75', '33', '39'], neutral ['15', '51', '19', '91'], weak ['82', '84', '42', '47']. Middle: prefer 2,3,6,1,5; avoid 4,7,8,9. Suffix: best ['33', '41', '14', '65', '75', '86']; good ['50', '59', '68', '66', '19']; avoid ['29', '92', '49', '94', '77', '22', '44', '88']. Ensure total reduces to one of the preferred totals; aim for endings 33/41/65/75/86.",
+    "verdict_thresholds": {
+      "excellent": 85,
+      "good": 70,
+      "average": 55,
+      "weak": 0
+    }
+  },
+  {
+    "life_path": 3,
+    "best_totals": [
+      3,
+      6,
+      9
+    ],
+    "neutral_totals": [
+      1,
+      5
+    ],
+    "avoid_totals": [
+      2,
+      4,
+      7,
+      8
+    ],
+    "preferred_prefixes": [
+      "85",
+      "86",
+      "95",
+      "65",
+      "75",
+      "33",
+      "39"
+    ],
+    "neutral_prefixes": [
+      "15",
+      "51",
+      "19",
+      "91"
+    ],
+    "weak_prefixes": [
+      "82",
+      "84",
+      "42",
+      "47"
+    ],
+    "middle_prefer": "3,6,9,1,5",
+    "middle_avoid": "2,4,7,8",
+    "best_suffixes": [
+      "33",
+      "41",
+      "14",
+      "65",
+      "75",
+      "86"
+    ],
+    "good_suffixes": [
+      "50",
+      "59",
+      "68",
+      "66",
+      "19"
+    ],
+    "avoid_suffixes": [
+      "29",
+      "92",
+      "49",
+      "94",
+      "77",
+      "22",
+      "44",
+      "88"
+    ],
+    "suggestion": "For Life Path 3: Prefer totals [3, 6, 9]; neutral [1, 5]; avoid [2, 4, 7, 8]. Prefixes: prefer ['85', '86', '95', '65', '75', '33', '39'], neutral ['15', '51', '19', '91'], weak ['82', '84', '42', '47']. Middle: prefer 3,6,9,1,5; avoid 2,4,7,8. Suffix: best ['33', '41', '14', '65', '75', '86']; good ['50', '59', '68', '66', '19']; avoid ['29', '92', '49', '94', '77', '22', '44', '88']. Ensure total reduces to one of the preferred totals; aim for endings 33/41/65/75/86.",
+    "verdict_thresholds": {
+      "excellent": 85,
+      "good": 70,
+      "average": 55,
+      "weak": 0
+    }
+  },
+  {
+    "life_path": 4,
+    "best_totals": [
+      1,
+      5,
+      6
+    ],
+    "neutral_totals": [
+      4,
+      8
+    ],
+    "avoid_totals": [
+      2,
+      7,
+      9
+    ],
+    "preferred_prefixes": [
+      "85",
+      "86",
+      "95",
+      "65",
+      "75",
+      "33",
+      "39"
+    ],
+    "neutral_prefixes": [
+      "15",
+      "51",
+      "19",
+      "91"
+    ],
+    "weak_prefixes": [
+      "82",
+      "84",
+      "42",
+      "47"
+    ],
+    "middle_prefer": "1,5,6",
+    "middle_avoid": "2,7,9 (limit 8)",
+    "best_suffixes": [
+      "33",
+      "41",
+      "14",
+      "65",
+      "75",
+      "86"
+    ],
+    "good_suffixes": [
+      "50",
+      "59",
+      "68",
+      "66",
+      "19"
+    ],
+    "avoid_suffixes": [
+      "29",
+      "92",
+      "49",
+      "94",
+      "77",
+      "22",
+      "44",
+      "88"
+    ],
+    "suggestion": "For Life Path 4: Prefer totals [1, 5, 6]; neutral [4, 8]; avoid [2, 7, 9]. Prefixes: prefer ['85', '86', '95', '65', '75', '33', '39'], neutral ['15', '51', '19', '91'], weak ['82', '84', '42', '47']. Middle: prefer 1,5,6; avoid 2,7,9 (limit 8). Suffix: best ['33', '41', '14', '65', '75', '86']; good ['50', '59', '68', '66', '19']; avoid ['29', '92', '49', '94', '77', '22', '44', '88']. Ensure total reduces to one of the preferred totals; aim for endings 33/41/65/75/86.",
+    "verdict_thresholds": {
+      "excellent": 85,
+      "good": 70,
+      "average": 55,
+      "weak": 0
+    }
+  },
+  {
+    "life_path": 5,
+    "best_totals": [
+      1,
+      5,
+      6
+    ],
+    "neutral_totals": [
+      3,
+      9
+    ],
+    "avoid_totals": [
+      2,
+      4,
+      7,
+      8
+    ],
+    "preferred_prefixes": [
+      "85",
+      "86",
+      "95",
+      "65",
+      "75",
+      "33",
+      "39"
+    ],
+    "neutral_prefixes": [
+      "15",
+      "51",
+      "19",
+      "91"
+    ],
+    "weak_prefixes": [
+      "82",
+      "84",
+      "42",
+      "47"
+    ],
+    "middle_prefer": "1,5,6,3,9",
+    "middle_avoid": "2,4,7,8",
+    "best_suffixes": [
+      "33",
+      "41",
+      "14",
+      "65",
+      "75",
+      "86"
+    ],
+    "good_suffixes": [
+      "50",
+      "59",
+      "68",
+      "66",
+      "19"
+    ],
+    "avoid_suffixes": [
+      "29",
+      "92",
+      "49",
+      "94",
+      "77",
+      "22",
+      "44",
+      "88"
+    ],
+    "suggestion": "For Life Path 5: Prefer totals [1, 5, 6]; neutral [3, 9]; avoid [2, 4, 7, 8]. Prefixes: prefer ['85', '86', '95', '65', '75', '33', '39'], neutral ['15', '51', '19', '91'], weak ['82', '84', '42', '47']. Middle: prefer 1,5,6,3,9; avoid 2,4,7,8. Suffix: best ['33', '41', '14', '65', '75', '86']; good ['50', '59', '68', '66', '19']; avoid ['29', '92', '49', '94', '77', '22', '44', '88']. Ensure total reduces to one of the preferred totals; aim for endings 33/41/65/75/86.",
+    "verdict_thresholds": {
+      "excellent": 85,
+      "good": 70,
+      "average": 55,
+      "weak": 0
+    }
+  },
+  {
+    "life_path": 6,
+    "best_totals": [
+      3,
+      6,
+      9
+    ],
+    "neutral_totals": [
+      1,
+      5
+    ],
+    "avoid_totals": [
+      2,
+      4,
+      7,
+      8
+    ],
+    "preferred_prefixes": [
+      "85",
+      "86",
+      "95",
+      "65",
+      "75",
+      "33",
+      "39"
+    ],
+    "neutral_prefixes": [
+      "15",
+      "51",
+      "19",
+      "91"
+    ],
+    "weak_prefixes": [
+      "82",
+      "84",
+      "42",
+      "47"
+    ],
+    "middle_prefer": "3,6,9,1,5",
+    "middle_avoid": "2,4,7,8",
+    "best_suffixes": [
+      "33",
+      "41",
+      "14",
+      "65",
+      "75",
+      "86"
+    ],
+    "good_suffixes": [
+      "50",
+      "59",
+      "68",
+      "66",
+      "19"
+    ],
+    "avoid_suffixes": [
+      "29",
+      "92",
+      "49",
+      "94",
+      "77",
+      "22",
+      "44",
+      "88"
+    ],
+    "suggestion": "For Life Path 6: Prefer totals [3, 6, 9]; neutral [1, 5]; avoid [2, 4, 7, 8]. Prefixes: prefer ['85', '86', '95', '65', '75', '33', '39'], neutral ['15', '51', '19', '91'], weak ['82', '84', '42', '47']. Middle: prefer 3,6,9,1,5; avoid 2,4,7,8. Suffix: best ['33', '41', '14', '65', '75', '86']; good ['50', '59', '68', '66', '19']; avoid ['29', '92', '49', '94', '77', '22', '44', '88']. Ensure total reduces to one of the preferred totals; aim for endings 33/41/65/75/86.",
+    "verdict_thresholds": {
+      "excellent": 85,
+      "good": 70,
+      "average": 55,
+      "weak": 0
+    }
+  },
+  {
+    "life_path": 7,
+    "best_totals": [
+      1,
+      5,
+      7
+    ],
+    "neutral_totals": [
+      3,
+      6
+    ],
+    "avoid_totals": [
+      2,
+      4,
+      8,
+      9
+    ],
+    "preferred_prefixes": [
+      "85",
+      "86",
+      "95",
+      "65",
+      "75",
+      "33",
+      "39"
+    ],
+    "neutral_prefixes": [
+      "15",
+      "51",
+      "19",
+      "91"
+    ],
+    "weak_prefixes": [
+      "82",
+      "84",
+      "42",
+      "47"
+    ],
+    "middle_prefer": "1,5,7",
+    "middle_avoid": "2,4,8,9",
+    "best_suffixes": [
+      "33",
+      "41",
+      "14",
+      "65",
+      "75",
+      "86"
+    ],
+    "good_suffixes": [
+      "50",
+      "59",
+      "68",
+      "66",
+      "19"
+    ],
+    "avoid_suffixes": [
+      "29",
+      "92",
+      "49",
+      "94",
+      "77",
+      "22",
+      "44",
+      "88"
+    ],
+    "suggestion": "For Life Path 7: Prefer totals [1, 5, 7]; neutral [3, 6]; avoid [2, 4, 8, 9]. Prefixes: prefer ['85', '86', '95', '65', '75', '33', '39'], neutral ['15', '51', '19', '91'], weak ['82', '84', '42', '47']. Middle: prefer 1,5,7; avoid 2,4,8,9. Suffix: best ['33', '41', '14', '65', '75', '86']; good ['50', '59', '68', '66', '19']; avoid ['29', '92', '49', '94', '77', '22', '44', '88']. Ensure total reduces to one of the preferred totals; aim for endings 33/41/65/75/86.",
+    "verdict_thresholds": {
+      "excellent": 85,
+      "good": 70,
+      "average": 55,
+      "weak": 0
+    }
+  },
+  {
+    "life_path": 8,
+    "best_totals": [
+      1,
+      3,
+      5,
+      6
+    ],
+    "neutral_totals": [
+      8
+    ],
+    "avoid_totals": [
+      2,
+      4,
+      7,
+      9
+    ],
+    "preferred_prefixes": [
+      "85",
+      "86",
+      "95",
+      "65",
+      "75",
+      "33",
+      "39"
+    ],
+    "neutral_prefixes": [
+      "15",
+      "51",
+      "19",
+      "91"
+    ],
+    "weak_prefixes": [
+      "82",
+      "84",
+      "42",
+      "47"
+    ],
+    "middle_prefer": "1,3,5,6",
+    "middle_avoid": "2,4,7,9",
+    "best_suffixes": [
+      "33",
+      "41",
+      "14",
+      "65",
+      "75",
+      "86"
+    ],
+    "good_suffixes": [
+      "50",
+      "59",
+      "68",
+      "66",
+      "19"
+    ],
+    "avoid_suffixes": [
+      "29",
+      "92",
+      "49",
+      "94",
+      "77",
+      "22",
+      "44",
+      "88"
+    ],
+    "suggestion": "For Life Path 8: Prefer totals [1, 3, 5, 6]; neutral [8]; avoid [2, 4, 7, 9]. Prefixes: prefer ['85', '86', '95', '65', '75', '33', '39'], neutral ['15', '51', '19', '91'], weak ['82', '84', '42', '47']. Middle: prefer 1,3,5,6; avoid 2,4,7,9. Suffix: best ['33', '41', '14', '65', '75', '86']; good ['50', '59', '68', '66', '19']; avoid ['29', '92', '49', '94', '77', '22', '44', '88']. Ensure total reduces to one of the preferred totals; aim for endings 33/41/65/75/86.",
+    "verdict_thresholds": {
+      "excellent": 85,
+      "good": 70,
+      "average": 55,
+      "weak": 0
+    }
+  },
+  {
+    "life_path": 9,
+    "best_totals": [
+      3,
+      6,
+      9
+    ],
+    "neutral_totals": [
+      1,
+      5
+    ],
+    "avoid_totals": [
+      2,
+      4,
+      7,
+      8
+    ],
+    "preferred_prefixes": [
+      "85",
+      "86",
+      "95",
+      "65",
+      "75",
+      "33",
+      "39"
+    ],
+    "neutral_prefixes": [
+      "15",
+      "51",
+      "19",
+      "91"
+    ],
+    "weak_prefixes": [
+      "82",
+      "84",
+      "42",
+      "47"
+    ],
+    "middle_prefer": "3,6,9 (with 1,5)",
+    "middle_avoid": "2,4,7,8",
+    "best_suffixes": [
+      "33",
+      "41",
+      "14",
+      "65",
+      "75",
+      "86"
+    ],
+    "good_suffixes": [
+      "50",
+      "59",
+      "68",
+      "66",
+      "19"
+    ],
+    "avoid_suffixes": [
+      "29",
+      "92",
+      "49",
+      "94",
+      "77",
+      "22",
+      "44",
+      "88"
+    ],
+    "suggestion": "For Life Path 9: Prefer totals [3, 6, 9]; neutral [1, 5]; avoid [2, 4, 7, 8]. Prefixes: prefer ['85', '86', '95', '65', '75', '33', '39'], neutral ['15', '51', '19', '91'], weak ['82', '84', '42', '47']. Middle: prefer 3,6,9 (with 1,5); avoid 2,4,7,8. Suffix: best ['33', '41', '14', '65', '75', '86']; good ['50', '59', '68', '66', '19']; avoid ['29', '92', '49', '94', '77', '22', '44', '88']. Ensure total reduces to one of the preferred totals; aim for endings 33/41/65/75/86.",
+    "verdict_thresholds": {
+      "excellent": 85,
+      "good": 70,
+      "average": 55,
+      "weak": 0
+    }
+  }
+]
