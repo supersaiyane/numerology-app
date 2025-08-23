@@ -1,6 +1,0 @@
-
-> numerology-server@1.0.0 start
-> node server.js
-
-API running on http://localhost:4000
-^C
