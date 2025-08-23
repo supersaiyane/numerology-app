@@ -7,14 +7,16 @@ import {
   scoreNumberClient, generateNumbersForRules,
 } from "./numerology.js";
 
+import rulesJson from "./data/rules_advanced_v2.4.json";
+
 // Try to import v2.4 rules JSON; if missing, show an instructional banner
-let rulesJson = { systems: { pythagorean: { life_paths: [] }, chaldean: { life_paths: [] }, modern_compound: { life_paths: [] } } };
-try {
-  rulesJson = await import("./data/rules_advanced_v2.4.json");
-  rulesJson = rulesJson.default || rulesJson;
-} catch (e) {
-  // keep placeholder; UI will show a setup note
-}
+// let rulesJson = { systems: { pythagorean: { life_paths: [] }, chaldean: { life_paths: [] }, modern_compound: { life_paths: [] } } };
+// try {
+//   rulesJson = await import("./data/rules_advanced_v2.4.json");
+//   rulesJson = rulesJson.default || rulesJson;
+// } catch (e) {
+//   // keep placeholder; UI will show a setup note
+// }
 
 const pill = (txt) => (
   <span style={{ padding: "4px 10px", marginRight: 6, borderRadius: 999, border: "1px solid #e5e7eb", fontSize: 12 }}>
